@@ -1,0 +1,9 @@
+# Optional document ingestion/parsing dependencies for attachment and file indexing flows.
+#
+# Install with:
+#   python -m pip install -r requirements.txt
+
+markitdown>=0.1.0
+pytesseract>=0.3.10
+pypdf>=4.0.0
+Pillow>=10.2.0
